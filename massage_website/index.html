@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كابتن مساج - خدمات المساج الاحترافية</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="كابتن مساج" class="logo-img">
+                <h1>كابتن مساج</h1>
+            </div>
+            <nav class="nav">
+                <a href="#home">الرئيسية</a>
+                <a href="#packages">الباقات</a>
+                <a href="#contact">التواصل</a>
+                <a href="#reviews">التقييمات</a>
+                <button class="admin-btn" onclick="showPasswordModal('upload')">
+                    <i class="fas fa-upload"></i> رفع
+                </button>
+                <button class="admin-btn" onclick="showPasswordModal('benefit')">
+                    <i class="fas fa-lightbulb"></i> فائدة
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>أهلاً وسهلاً</h2>
+            <p>خدمات المساج الاحترافية لراحتك وصحتك</p>
+            <div class="hero-image">
+                <img src="massage-hero.jpg" alt="خدمات المساج">
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2>باقاتنا المميزة</h2>
+            
+            <!-- Regular Package -->
+            <div class="package-card regular">
+                <div class="package-header">
+                    <h3>١. باقة عادية</h3>
+                    <div class="price">١٥,٠٠٠ دينار</div>
+                </div>
+                <div class="package-content">
+                    <div class="services">
+                        <h4>تشمل:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> عضلات الظهر والأرجل الخلفية</li>
+                            <li><i class="fas fa-check"></i> مساج يد ✋🏻</li>
+                            <li><i class="fas fa-check"></i> مسدس تدليك</li>
+                            <li><i class="fas fa-check"></i> أداة الگواشة 🪃</li>
+                        </ul>
+                    </div>
+                    <div class="duration">
+                        <i class="fas fa-clock"></i>
+                        <span>المدة: ٢٥ - ٣٠ دقيقة</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIP Package -->
+            <div class="package-card vip">
+                <div class="package-header">
+                    <h3>٢. باقة VIP</h3>
+                    <div class="price">٢٥,٠٠٠ دينار</div>
+                    <div class="vip-badge">VIP</div>
+                </div>
+                <div class="package-content">
+                    <div class="services">
+                        <h4>تشمل:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> عضلات الرقبة</li>
+                            <li><i class="fas fa-check"></i> عضلات الأذرع</li>
+                            <li><i class="fas fa-check"></i> عضلات الظهر</li>
+                            <li><i class="fas fa-check"></i> عضلات الأرجل الخلفية والأمامية</li>
+                            <li><i class="fas fa-check"></i> حجامة هوائية على طول الجسم</li>
+                            <li><i class="fas fa-check"></i> أشعة حرارية للاسترخاء</li>
+                            <li><i class="fas fa-check"></i> مساج يد ✋🏻</li>
+                            <li><i class="fas fa-check"></i> مسدس تدليك</li>
+                            <li><i class="fas fa-check"></i> مساج بعصا البامبو</li>
+                            <li><i class="fas fa-check"></i> أداة الگواشة 🪃 السلستيل</li>
+                        </ul>
+                    </div>
+                    <div class="duration">
+                        <i class="fas fa-clock"></i>
+                        <span>المدة: ٤٠ - ٥٠ دقيقة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Hours -->
+    <section class="working-hours">
+        <div class="container">
+            <h2>أوقات العمل</h2>
+            <div class="hours-info">
+                <i class="fas fa-clock"></i>
+                <span>من ٦:٣٠ مساءً إلى ١١:٠٠ ليلاً</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>التواصل معنا</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <h3>واتساب</h3>
+                        <a href="https://wa.me/9647721806068">+964 772 180 6068</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-telegram"></i>
+                    <div>
+                        <h3>تليجرام</h3>
+                        <a href="https://t.me/+9647721806068">+964 772 180 6068</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2>التقييمات</h2>
+            <div class="add-review">
+                <h3>أضف تقييمك</h3>
+                <div class="rating-input">
+                    <span>التقييم:</span>
+                    <div class="stars" id="rating-stars">
+                        <i class="fas fa-star" data-rating="1"></i>
+                        <i class="fas fa-star" data-rating="2"></i>
+                        <i class="fas fa-star" data-rating="3"></i>
+                        <i class="fas fa-star" data-rating="4"></i>
+                        <i class="fas fa-star" data-rating="5"></i>
+                    </div>
+                </div>
+                <textarea id="review-text" placeholder="اكتب تقييمك هنا..."></textarea>
+                <input type="text" id="reviewer-name" placeholder="اسمك (اختياري)">
+                <button onclick="submitReview()">إرسال التقييم</button>
+            </div>
+            <div class="reviews-list" id="reviews-list">
+                <!-- Reviews will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Sections (Hidden by default) -->
+    <div id="upload-section" class="admin-section" style="display: none;">
+        <div class="admin-content">
+            <h2>رفع الملفات</h2>
+            <div class="upload-form">
+                <input type="file" id="file-upload" accept="image/*,video/*" multiple>
+                <button onclick="uploadFiles()">رفع الملفات</button>
+            </div>
+            <div class="uploaded-files" id="uploaded-files">
+                <!-- Uploaded files will appear here -->
+            </div>
+            <button class="close-admin" onclick="closeAdminSection()">إغلاق</button>
+        </div>
+    </div>
+
+    <div id="benefit-section" class="admin-section" style="display: none;">
+        <div class="admin-content">
+            <h2>فائدة</h2>
+            <div class="benefit-form">
+                <textarea id="benefit-text" placeholder="اكتب النص المفيد هنا..."></textarea>
+                <button onclick="publishBenefit()">نشر</button>
+            </div>
+            <div class="benefits-list" id="benefits-list">
+                <!-- Benefits will appear here -->
+            </div>
+            <button class="close-admin" onclick="closeAdminSection()">إغلاق</button>
+        </div>
+    </div>
+
+    <!-- Password Modal -->
+    <div id="password-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <h3>أدخل كلمة المرور</h3>
+            <input type="password" id="password-input" placeholder="كلمة المرور">
+            <div class="modal-buttons">
+                <button onclick="checkPassword()">تأكيد</button>
+                <button onclick="closePasswordModal()">إلغاء</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; ٢٠٢٥ كابتن مساج. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
